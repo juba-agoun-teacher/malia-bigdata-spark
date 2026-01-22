@@ -30,7 +30,7 @@ Proposez la démarche à suivre pour effectuer la tâche de comptage des mots da
 
 ### 1. Préparation des données :
 
-Téléchargez ce document texte [__ici__](https://moodle.univ-lyon2.fr/mod/resource/view.php?id=222816) que vous utiliserez pour cet exercice.
+Téléchargez ce document texte [__ici__](https://univlyon2fr-my.sharepoint.com/:t:/g/personal/juagoun_univ-lyon2_fr/EfJKxaJewl9Jl946nMq9iaoBVw2U2jxnds6N-oc9k45VgA?e=PNRdNk) que vous utiliserez pour cet exercice. ( /!\ Ne tentez pas de le visualiser sur le navigateur!)
 
 
 ### 2. Développement du programme : 
